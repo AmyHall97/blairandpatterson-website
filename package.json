@@ -10,6 +10,7 @@
     "deploy": "npm run build && wrangler deploy"
   },
   "devDependencies": {
+    "@types/node": "^24.19.5",
     "vite": "^8.0.0",
     "wrangler": "^4.0.0"
   }
